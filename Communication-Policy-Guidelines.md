@@ -7,8 +7,9 @@ When should you use @channel to make an announcement on Slack?
 * Weekly Meeting agenda
 * Weekly Meeting Notes
 * Weekly Task assignments
-* Utilize Facebook Messenger for main mode of communication
+* Utilize Slack for main mode of communication
 
 When someone asks a question, who should reply? The "right" person or everyone?
 * Anyone who is aware of the information should reply to the question.
 * If the ‘right’ person is able to check the message later, should confirm if the information is indeed correct, or if any clarification is needed.
+* If the ‘right’ person is not available at the moment, whoever is available should contact that ‘right’ p
