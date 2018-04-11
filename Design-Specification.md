@@ -13,39 +13,40 @@ Rationale) The Parent must create a task for their child to execute. Without a t
   * Assign the task to specific children
 
 
-Determine the Redeem system
+#### Determine the Redeem system
 Rationale) The Parent must set the boundaries of what can be rewarded with the given amount of virtual money. They are the ones to decide how much effort translates to the type of reward. Each family comes from a different financial background, so they will each have a unique reward system (lower financial backgrounds provide lower value rewards and vice versa).
-Specify the reward
-Actual money
-Prize / Activities
-Specify how much virtual money needed to redeem each reward
+* Specify the reward
+* Actual money
+* Prize / Activities
+* Specify how much virtual money needed to redeem each reward
 
-Confirm the Completion of Tasks
+#### Confirm the Completion of Tasks
 Rationale) When a child completes a task, the parent should confirm that the task done satisfies the requirements. Once the task is confirmed, the task is either removed from the task dashboard or stays (depending on task recurrence) and is added to the child’s task history.
-Confirm the task is completed
-Distribute the virtual money
-More work is required to complete tasks
-Add comments to explain what more need to be done
-Reset a due date
-Notification sent to child
+* Confirm the task is completed
+* Distribute the virtual money
+* More work is required to complete tasks
+* Add comments to explain what more need to be done
+* Reset a due date
+* Notification sent to child
 
-Children
-View Tasks
+### Children
+#### View Tasks
 Rationale) A child must be able to view the available tasks to decide which one to complete. Children are able to view, read and comprehend the task description before committing to it. 
-See a list of tasks that parents assign to them
-Click a task to see details
-Accept Task
+* See a list of tasks that parents assign to them
+* Click a task to see details
+#### Accept Task
 Rationale) There will be multiple tasks to be completed and to know which one is in progress, the child will accept the task. Accepting tasks subdues conflict between siblings as it lets them know if another child has a task in progress rather than arguing who completed the task first. It give freedom to children to pick and choose a task and acknowledge that assigned task so parents know that task is being worked on or it is in progress.  
-One task per child 
-Adding Task to List 
+* A task is only distributed to one child 
+#### Adding Task to List 
 Rationale) Children are able to add a task to their to-do list but they do not have to commit to that task unless they confirm or accept that task. Similar to Amazon shopping cart feature. 
-Just like Amazon cart before checkout 
-Multiple kids can add one task in their to do list but whoever accepts the task completes it gets the reward. 
-Confirm the Task is Done
+* Similar to Amazon cart before checkout 
+* Multiple kids can add one task to their to-do list but whoever accepts the task completes it gets the reward.
+ 
+#### Confirm the Task is Done
 Rationale) When the child is done doing their task, they mark it is done. This signifies the parent with a notification that the task is complete and calls for them to check if it was actually completed. 
-We want parents to see that the job is well done and that task is confirmed. 
-Will notify parents that the task is done and stay as pending until parent confirms completion of task
+* Parents see that the job is well done and that task is confirmed. 
+* The task stays as pending until parent confirms completion of a task
 
-Redeem Rewards
-Rationale) We want children to be able to use their accumulated points/digital cash to redeem to an actual cash or other reward that parents designated. 
-Send notification to parents what rewards were redeemed
+#### Redeem Rewards
+Rationale) We want children to be able to use their accumulated points/digital cash to redeem for an actual cash or another reward that parents designated. 
+* Send notification to parents what rewards were redeemed
