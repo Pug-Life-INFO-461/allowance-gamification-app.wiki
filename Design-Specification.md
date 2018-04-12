@@ -56,3 +56,8 @@ Rationale) We want children to be able to use their accumulated points/digital c
 
 ## Workflow
 
+![](https://github.com/Pug-Life-INFO-461/allowance-gamification-app/blob/master/workflow.png)
+
+## Sketch Mockup
+![](https://github.com/Pug-Life-INFO-461/allowance-gamification-app/blob/master/Sketches_Page_1.png)
+![](https://github.com/Pug-Life-INFO-461/allowance-gamification-app/blob/master/Sketches_Page_2.png)
