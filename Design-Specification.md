@@ -53,3 +53,6 @@ Rationale) When the child is done doing their task, they mark it is done. This s
 #### Redeem Rewards
 Rationale) We want children to be able to use their accumulated points/digital cash to redeem for an actual cash or another reward that parents designated. 
 * Send notification to parents what rewards were redeemed
+
+## Workflow
+
