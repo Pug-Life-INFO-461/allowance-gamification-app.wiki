@@ -1,6 +1,9 @@
 ## Problem Statement
 As parents get busy and household tasks begin piling up, there is the problem of who completes what tasks. Often times parents assign tasks to their kids. The problem is created when children are lackadaisical and have little motivation to complete these tasks. With fixed allowances, this poses a problem with task complexity. For example, if a child receives an already set allowance, tasks that are more difficult to complete, get neglected.
 
+## Solution 
+Our solution is to reduce that task management complexity by creating a web application that is easily accessible and learnable. It has features that allow parents to assign tasks and their children to accept and complete those tasks to get point based rewards. 
+
 ## Features
 ### Parents
 
@@ -27,7 +30,7 @@ Rationale) When a child completes a task, the parent should confirm that the tas
 * More work is required to complete tasks
 * Add comments to explain what more need to be done
 * Reset a due date
-* Notification sent to child
+* Notification sent to the child
 
 ### Children
 #### View Tasks
@@ -35,7 +38,7 @@ Rationale) A child must be able to view the available tasks to decide which one 
 * See a list of tasks that parents assign to them
 * Click a task to see details
 #### Accept Task
-Rationale) There will be multiple tasks to be completed and to know which one is in progress, the child will accept the task. Accepting tasks subdues conflict between siblings as it lets them know if another child has a task in progress rather than arguing who completed the task first. It give freedom to children to pick and choose a task and acknowledge that assigned task so parents know that task is being worked on or it is in progress.  
+Rationale) There will be multiple tasks to be completed and to know which one is in progress, the child will accept the task. Accepting tasks subdues conflict between siblings as it lets them know if another child has a task in progress rather than arguing who completed the task first. It gives freedom to children to pick and choose a task and acknowledge that assigned task so parents know that task is being worked on or it is in progress.  
 * A task is only distributed to one child 
 #### Adding Task to List 
 Rationale) Children are able to add a task to their to-do list but they do not have to commit to that task unless they confirm or accept that task. Similar to Amazon shopping cart feature. 
