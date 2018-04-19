@@ -136,6 +136,26 @@ type User struct {
 }
 ```
 ### Task Object
+```golang 
+type Task struct {
+	name        string
+	createdTime time.Time
+	updatedTime time.Time
+	dueDate     time.Time
+	rewardPoint int64
+	description string
+	category    string
+	assignedTo  []User
+	status      TaskStatus
+}
+```
+### Task Status Object
+```golang
+type TaskStatus struct {
+	completed bool
+	pending   bool
+}
+```
 ### Reward Object
 ```golang
 type Reward struct {
@@ -147,5 +167,15 @@ type Reward struct {
 	description string
 	category    string
 	assignedTo  []User
+}
+```
+
+### FamilyGroup Object
+```golang
+type FamilyGroup struct {
+	name        string
+	users       []User
+	createdTime time.Time
+	inviteCode  string
 }
 ```
