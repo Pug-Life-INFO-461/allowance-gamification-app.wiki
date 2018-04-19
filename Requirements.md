@@ -28,7 +28,7 @@
   * Bar at the top of the screen with circles representing user profiles. Clicking on a circle takes users to that user’s profile. That user’s profile display is very similar to the user profile tab explained above. 
 
 ## Task Tab
-### Parents perspective 
+### Parents Perspective 
 * For parents after logging in or creating an account they will see three bottom navigation tabs that offer to create a `FAMILY`, `TASK`, and set `REWARDS`. 
 * Adding tasks 
   * For creating tasks parents click the Add sign + which brings them a form to fill out: 	
@@ -50,39 +50,40 @@
   * Once done click Save button is changed to “Create”
 * Confirming/Rewarding 
   * Once a task has been done children will click the Done button which will notify parent with a pop-up for confirmation of completed task which options to Reward the child or to ask for Re-Do on the task. This notification will include a picture/video of the task if parents are not able to physically attend and confirm the task. 
-Children Perspective 
-Top navigation
-Unclaimed | Completed
-A list of tasks will be displayed that are classified under the top navigations 
-Children can accept a tag by swiping right 
-Once a task is accepted children are prompted to Accept or Decline that task 
-Once they accepted a task it will appear in Pending category for parents 
-They can only accept one task at time 
-If children change their mind they are able to a Pause button on the progress pop-up that pops up once they click accept and it will return that task back to the Unclaimed section of the top category. 
-Once the task is complete are able to click the Done button in which it notifies the parent with a pop-up that the task is finished and parents are able to go checkout the task has been completed and click Reward button to reward their children for job completed task. 
-Bottom navigation 
-Stays the same for both parents and children 
-Task item limitations 
-Rewards can only be numbers that are integers representing virtual money 
-Data Type = integers 
-Due date can only be today or future days 
-Data type = integers representing 
-Date, time (hours, minutes, & seconds) 
-Notes requires parents to add descriptive note 
-datatype=characters 
 
-# Rewards Tab
+### Children Perspective 
+* Top navigation
+  * Unclaimed | Completed
+  * A list of tasks will be displayed that are classified under the top navigations 
+  * Children can accept a tag by swiping right 
+  * Once a task is accepted children are prompted to Accept or Decline that task 
+  * Once they accepted a task it will appear in Pending category for parents 
+  * They can only accept one task at time 
+  * If children change their mind they are able to a Pause button on the progress pop-up that pops up once they click accept and it will return that task back to the Unclaimed section of the top category. 
+  * Once the task is complete are able to click the Done button in which it notifies the parent with a pop-up that the task is finished and parents are able to go checkout the task has been completed and click Reward button to reward their children for job completed task. 
+* Bottom navigation 
+  * Stays the same for both parents and children 
+**Task item limitations **
+* Rewards can only be numbers that are integers representing virtual money 
+  * Data Type = integers 
+* Due date can only be today or future days 
+  * Data type = integers representing 
+    * Date, time (hours, minutes, & seconds) 
+* Notes requires parents to add descriptive note 
+  * datatype=characters 
 
-Create Rewards
-Rationale) The parent can set awards which is specific to only their family group
-Create rewards
-The parent can create a new reward by going to the task tab and clicking on the icon on the bottom right which is a circular icon with a `+` indicating the user can add.
-By clicking on the add icon, the user will be redirected to the create reward view. There similar to the create task, the user can set `Reward Name`, `Reward`, `Description`, `Category`
-The parent can also select which child to allow the reward too. This is to prevent underaged childern from redeeming inappropriate rewards.
-There is a `create` button that spans the entire lower screen. Once clicked, it will generate the reward and direct the user back to the rewards view.
-Edit/delete reward
-If the user wishes to edit the reward, the user can click on the reward and will show a pencil indicating edit. Then similar to the create view, the values will be prefilled with the already selected fields. The user can edit any field they want and select `save`.
-If the user wants to delete the reward, they can by clicking `delete` in the edit view. 
+## Rewards Tab
+
+### Create Rewards
+**Rationale) The parent can set awards which is specific to only their family group**
+* Create rewards
+  * The parent can create a new reward by going to the task tab and clicking on the icon on the bottom right which is a circular icon with a `+` indicating the user can add.
+  * By clicking on the add icon, the user will be redirected to the create reward view. There similar to the create task, the user can set `Reward Name`, `Reward`, `Description`, `Category`
+  * The parent can also select which child to allow the reward too. This is to prevent underaged childern from redeeming inappropriate rewards.
+  * There is a `create` button that spans the entire lower screen. Once clicked, it will generate the reward and direct the user back to the rewards view.
+* Edit/delete reward
+  * If the user wishes to edit the reward, the user can click on the reward and will show a pencil indicating edit. Then similar to the create view, the values will be prefilled with the already selected fields. The user can edit any field they want and select `save`.
+  * If the user wants to delete the reward, they can by clicking `delete` in the edit view. 
 Discover rewards
 Rationale) The user can view rewards which can be redeemed.
 View rewards
