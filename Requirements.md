@@ -16,40 +16,40 @@
   * A list of the task title along with the username of who completed the tasks are listed in chronological order (oldest on the top and newest on the bottom). The tasks can be swiped right to show that the parent approves the task is completed. Left swipe shows that the parent disapproves and the child is notified that the task still needs work. Swiping right results in the achievement of the task to display on most recent accomplished tasks in the family tab (discussed below).
 
 
-# Family Tab
+## Family Tab
 
-Discover achievements/activities
-Rationale) The user can view achievements/activities that other family members have completed. The interaction between members through achievements is created. The user can also view other family member stats.
-View family member achievements
-The user scrolls through the family section. Achievements/activities are displayed chronologically with the top achievement being the most recent.  
-Commenting/Current Mood
-Other family members can scroll to a certain achievement that was completed and touch the chat text box to add a comment or express their current mood by choosing an emoji. Threads to existing ongoing conversational achievements are notified to all participating users.
-Viewing Family Member Stats
-Bar at the top of the screen with circles representing user profiles. Clicking on a circle takes users to that user’s profile. That user’s profile display is very similar to the user profile tab explained above. 
+### Discover achievements/activities
+**Rationale) The user can view achievements/activities that other family members have completed. The interaction between members through achievements is created. The user can also view other family member stats.**
+* View family member achievements
+  * The user scrolls through the family section. Achievements/activities are displayed chronologically with the top achievement being the most recent.  
+* Commenting/Current Mood
+  * Other family members can scroll to a certain achievement that was completed and touch the chat text box to add a comment or express their current mood by choosing an emoji. Threads to existing ongoing conversational achievements are notified to all participating users.
+* Viewing Family Member Stats
+  * Bar at the top of the screen with circles representing user profiles. Clicking on a circle takes users to that user’s profile. That user’s profile display is very similar to the user profile tab explained above. 
 
-# Task Tab
-Parents perspective 
-For parents after logging in or creating an account they will see three bottom navigation tabs that offer to create a FAMILY, TASK, and set REWARDS. 
-Adding tasks 
-For creating tasks parents click the Add sign + which brings them a form to fill out: 	
-Set points value ($ virtual money)
-Set due date
-Assign to kid 
-Add note 
-Should show a text box 
-Set category
-Creating Task
-After filling out this form, parent can click the SAVE button uptop across from the BACK button a task has being created and assigned to a specific child. 
-Don’t want to assign task 
-If parent don’t want to assign a task in the middle of filling out a task form they can click the back button to go back to task page where they have access to see Unclaimed, In Progress, Pending, & Complete Tabs in the upper navigation bar. 
-To delete/remove 
-task parents can swipe left on tasks that are assigned but unclaimed
-Editing Created Tasks
-Press and hold already created tasks to edit
-Automatically takes you to editing mode in which you can edit the specification
-Once done click Save button is changed to “Create”
-Confirming/Rewarding 
-Once a task has been done children will click the Done button which will notify parent with a pop-up for confirmation of completed task which options to Reward the child or to ask for Re-Do on the task. This notification will include a picture/video of the task if parents are not able to physically attend and confirm the task. 
+## Task Tab
+### Parents perspective 
+* For parents after logging in or creating an account they will see three bottom navigation tabs that offer to create a `FAMILY`, `TASK`, and set `REWARDS`. 
+* Adding tasks 
+  * For creating tasks parents click the Add sign + which brings them a form to fill out: 	
+    * Set points value ($ virtual money)
+    * Set due date
+    * Assign to kid 
+    * Add note 
+      * Should show a text box 
+    * Set category
+* Creating Task
+  * After filling out this form, parent can click the SAVE button uptop across from the BACK button a task has being created and assigned to a specific child. 
+* Don’t want to assign task 
+  * If parent don’t want to assign a task in the middle of filling out a task form they can click the back button to go back to task page where they have access to see `Unclaimed`, `In Progress`, `Pending`, & `Complete` Tabs in the upper navigation bar. 
+* To delete/remove 
+  * task parents can swipe left on tasks that are assigned but unclaimed
+* Editing Created Tasks
+  * Press and hold already created tasks to edit
+  * Automatically takes you to editing mode in which you can edit the specification
+  * Once done click Save button is changed to “Create”
+* Confirming/Rewarding 
+  * Once a task has been done children will click the Done button which will notify parent with a pop-up for confirmation of completed task which options to Reward the child or to ask for Re-Do on the task. This notification will include a picture/video of the task if parents are not able to physically attend and confirm the task. 
 Children Perspective 
 Top navigation
 Unclaimed | Completed
