@@ -124,3 +124,28 @@
   * The user will be able to close the menu once it reads the message.
 * Shows system error
   * If the user encounters a wifi connection error, backend server error. The user will be notified by the popup window. But this will also leave a log for engineers to determine the cause and release a patch in the future.
+
+## Data Objects
+### User Object
+```golang
+type User struct {
+	name      string
+	user_name string
+	password  []byte
+	email     string
+}
+```
+### Task Object
+### Reward Object
+```golang
+type Reward struct {
+	name        string
+	createdTime time.Time
+	updatedTime time.Time
+	dueDate     time.Time
+	rewardPoint int64
+	description string
+	category    string
+	assignedTo  []User
+}
+```
